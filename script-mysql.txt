@@ -1,0 +1,8 @@
+create database sistema_login;
+use sistema_login;
+
+create table usuarios(
+	id int primary key auto_increment,
+	login varchar(50) NOT NULL,
+	senha varchar(60) NOT NULL
+);
